@@ -1,0 +1,89 @@
+.section ul li{
+    float: left;
+    list-style-type: none;
+    margin: 10px;
+}
+.box{
+       display: flex;
+}
+.img1{
+    margin-top: 25px;
+}
+.bigbox{
+    display: flex;
+    justify-content: space-between;
+}
+.box2{
+    display: flex;
+    gap: 20px;
+}
+.img2{
+    width: 60px;
+}
+i{
+    margin-top: 20px;
+}
+.img3{
+    border-radius: 20px;
+    width: 460px;
+}
+.img4{
+    width: 100px;
+    border-radius: 20px;
+}
+.img5{
+    width: 100px;
+    border-radius: 20px;
+    border: 2px solid rgb(36, 26, 8);
+}
+.box4{
+    display: flex;
+    gap: 20px;
+}
+.p1{
+    color: rgb(131, 131, 131);
+    font-weight: bolder;
+}
+.p3{
+    font-size: 40px;
+    font-weight: bolder;
+}
+.p2{
+    color: gray;
+}
+.bigcontainer{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 130px;
+}
+.container3{
+    margin-top: 40px;
+}
+.money{
+    display: flex;
+    gap: 8px;
+}
+.money2{
+    margin-top: 5px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    height: 50px;
+    width: 60px;
+        display: flex;
+    justify-content: center;
+
+}
+.p4{
+    font-size: 30px;
+    font-weight: bolder;
+}
+button{
+    background-color: orange;
+    border: none;
+    border-radius: 7px;
+    width: 190px;
+    height: 50px;
+}
+
